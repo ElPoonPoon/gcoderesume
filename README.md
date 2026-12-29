@@ -72,14 +72,14 @@ The **Instructions** button in the program covers every step in detail. In short
 3. **Load the bed mesh again** if it was cleared, for example with `BED_MESH_PROFILE LOAD=default`. Do this before measuring.
 4. **Measure the print.** Lower the nozzle until it just touches a finished part of the top layer, and note the Z height.
 5. **Load the original file and type that height.** Don't add a layer yourself. With 0.2 mm layers, entering 69.9 resumes at 70.1.
-6. **If the last layer is only partly printed,** press ▼ once and use ACCURATE START to pick where it stopped.
+6. **If you think you can pinpoint precisely where in the current layer the print failed,** press ▼ once and use ACCURATE START to pick where it stopped.
 7. **Check the start block** and save the new file.
 8. **Get the printer ready.** Heat the nozzle and bed to the temperatures shown, prime the filament, and park the nozzle 5-10 mm above the top of the print, near the start point but not over the part.
 9. **Start the new file** and watch the first layer.
 
 ## Reducing retractions
 
-Every retraction drags the same short piece of filament back past the extruder gear. Many retractions with little extrusion between them can grind through it.
+Every retraction drags the same short piece of filament back past the extruder gear. Some slicers will produce a high number of retractions over a section of filament on certain prints which can grind the filament down so much that the extruder gear ends up eating into the filament and slipping causing the filament to stop extruding. This effect is compounded if you have a setup with higher than desirable drag on the filament due to the bowden or spool setup, such as my own K1 Max. Reducing the amount of times any section of filament is sent back and forth through the extruder gear can significantly reduce failure rates due to this problem at the cost of some extra stringing.
 
 Open **RETRACTION ADJUST** and pick a method:
 
