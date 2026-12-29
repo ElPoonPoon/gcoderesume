@@ -25,18 +25,18 @@ It can also thin out excessive retractions, a common cause of ground-down filame
 - Save your adjustments and apply them to other files by dropping them onto the program.
 
 
-** Screenshots
-![Main Window]<img width="1184" height="835" alt="image" src="https://github.com/user-attachments/assets/3f4e0a8e-793a-45b6-ba83-51f6e5bdfd75" />
+## Screenshots
+### Main Window <img width="1184" height="835" alt="image" src="https://github.com/user-attachments/assets/3f4e0a8e-793a-45b6-ba83-51f6e5bdfd75" />
 <br>
 
 
-![Accurate Start]<img width="1180" height="831" alt="image" src="https://github.com/user-attachments/assets/82199027-04e2-4cad-aa79-e17dc5c07438" />
+### Accurate Start <img width="1180" height="831" alt="image" src="https://github.com/user-attachments/assets/82199027-04e2-4cad-aa79-e17dc5c07438" />
 <br>
 
 
-![Retraction Analysis]<img width="1184" height="834" alt="image" src="https://github.com/user-attachments/assets/a768bae6-1b45-44c2-b813-721dee3b3f33" />
+### Retraction Analysis <img width="1184" height="834" alt="image" src="https://github.com/user-attachments/assets/a768bae6-1b45-44c2-b813-721dee3b3f33" />
 <br>
-
+<br>
 Your original file is never changed.
 
 ## Install
