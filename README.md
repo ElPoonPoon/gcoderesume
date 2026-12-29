@@ -24,12 +24,24 @@ It can also thin out excessive retractions, a common cause of ground-down filame
 - **Retraction Analysis** lists the worst layers and plays back the nozzle's path, marking each retraction.
 - Save your adjustments and apply them to other files by dropping them onto the program.
 
+
+<img width="1184" height="835" alt="image" src="https://github.com/user-attachments/assets/3f4e0a8e-793a-45b6-ba83-51f6e5bdfd75" />
+**Main Window**
+
+
+<img width="1180" height="831" alt="image" src="https://github.com/user-attachments/assets/82199027-04e2-4cad-aa79-e17dc5c07438" />
+**Accurate Start**
+
+
+<img width="1184" height="834" alt="image" src="https://github.com/user-attachments/assets/a768bae6-1b45-44c2-b813-721dee3b3f33" />
+**Retraction Analysis**
+
 Your original file is never changed.
 
 ## Install
 
 ### Windows
-If there is a `.exe` on the [Releases](../../releases) page, download and run it. Keep it in a folder you can write to, such as Documents, because saved settings and adjusted files are stored next to it.
+Download the exe from the releases section. Keep it in a folder you can write to, such as Documents, because saved settings and adjusted files are stored next to it.
 
 ### From source
 You need Python 3.8 or newer with tkinter. There is nothing else to install.
